@@ -308,7 +308,7 @@ Penjelasan Bagian
    * Izin Owner: Jika Anda menambahkan tag "owner", perintah tersebut secara otomatis menjadi owner-only.
  * handler.help
    * Digunakan sebagai deskripsi perintah di /menu.
-
+edit dikit
 
 Setelah file disimpan di folder yang sesuai, bot akan otomatis (hot-reload) mendeteksinya dan perintah baru akan langsung tersedia.
 
